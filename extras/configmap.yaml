@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  APP_TITLE: "Cats vs Dogs - Configured by ConfigMap"
+  LOG_LEVEL: "INFO"

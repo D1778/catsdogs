@@ -1,0 +1,19 @@
+replicaCount: 2
+
+image:
+  repository: catsdogs
+  tag: v1
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 30081
+
+config:
+  title: "Cats vs Dogs (Helm)"
+  logLevel: "INFO"
+
+secret:
+  dbUser: "sample-user"
+  dbPassword: "sample-password-not-real"
