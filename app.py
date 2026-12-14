@@ -7,7 +7,7 @@ from prometheus_client import CONTENT_TYPE_LATEST, Counter, generate_latest
 app = Flask(__name__)
 
 VERSION = os.environ.get("APP_VERSION", "v1")
-TITLE = os.environ.get("APP_TITLE", "Cats vs Dogs")
+TITLE = os.environ.get("APP_TITLE", "Cats vs Dogs - Updated by CI/CD")
 DB_USER = os.environ.get("DB_USER", "")
 DB_PASSWORD = os.environ.get("DB_PASSWORD", "")
 COLOR = {"v1": "#2563eb", "v2": "#16a34a"}.get(VERSION, "#9333ea")
